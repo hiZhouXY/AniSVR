@@ -1,0 +1,36 @@
+# Build products and Python caches
+build/
+dist/
+*.so
+*.o
+*.a
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.eggs/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local environments, credentials, data and generated results
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+data/
+datas/
+output/
+outputs/
+results/
+result/
+logs/
+log/
+ckpt/
+ckpts/
+checkpoints/
+fig/
+*.pt
+*.pth
+*.ckpt
+.DS_Store

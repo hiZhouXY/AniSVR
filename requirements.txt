@@ -1,0 +1,25 @@
+# Install a CUDA-compatible PyTorch and torchvision first; see README.md.
+numpy>=1.24,<2
+einops
+opencv-python==4.8.0.74
+yacs
+tqdm
+natsort
+pillow
+imageio
+imageio-ffmpeg
+scipy
+scikit-image
+pycolmap
+plyfile
+shapely
+trimesh==4.0.4
+open3d==0.18.0
+gpytoolbox
+scikit-learn
+matplotlib
+lpips
+pytorch-msssim
+git+https://github.com/rahul-goel/fused-ssim/
+viser
+pyrender
